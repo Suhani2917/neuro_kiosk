@@ -1,0 +1,9 @@
+torch==2.6.0
+torchvision==0.21.0
+spikingjelly==2.0.0
+numpy
+Pillow>=10.0
+fastapi
+uvicorn
+requests
+python-multipart
